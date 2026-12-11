@@ -3,8 +3,8 @@ class Tcapsule < Formula
 
   desc "Install Samba 4 on Apple Time Capsules and AirPort Extremes"
   homepage "https://github.com/jamesyc/TimeCapsuleSMB"
-  url "https://github.com/jamesyc/TimeCapsuleSMB/archive/refs/tags/v3.8.9.tar.gz"
-  sha256 "6fa28f484a70f66e37b6f3ef766b67e13bcdee170d5a85fe86c088277b343fc6"
+  url "https://github.com/jamesyc/TimeCapsuleSMB/archive/refs/tags/v3.9.0.tar.gz"
+  sha256 "026a75128fc5247fa6ada1bface19e0decc0943086f0c22024f92aea91a0fbdd"
   license "GPL-3.0-only"
 
   depends_on "python@3.15"
@@ -23,13 +23,13 @@ class Tcapsule < Formula
   end
 
   resource "pycryptodome" do
-    url "https://files.pythonhosted.org/packages/d6/4d/dfbdfacc0579fa4394e3a442f034c2fb41a44d95d21bf9cd85cee89c3df6/pycryptodome-4.5.0.tar.gz"
-    sha256 "51e97a8d1cf101974bc40c20b3191cb1903891e5c172346943d5d4f3bc4f9d83"
+    url "https://files.pythonhosted.org/packages/70/b4/824650b6e99ea44e9f5c10f72e39f50f7d5c146cc0cc6378865d132e9666/pycryptodome-4.7.0.tar.gz"
+    sha256 "64bca4827d2cd3aa068645da98195797283b0ff5a1a4171576539bb537ccda55"
   end
 
   resource "zeroconf" do
-    url "https://files.pythonhosted.org/packages/d6/dd/b1eb6a87dc0376289fb78c13231c4702797da49dd0da062c5d46a4cff865/zeroconf-0.154.0.tar.gz"
-    sha256 "830315497af9bbd75924c2218cd3b64f0bde0e808ee316aabb5d9288836c0c43"
+    url "https://files.pythonhosted.org/packages/66/84/bfbf32f777495ff9d96aff380570cd1b38e05f8787c0d6d4cc6a144c2033/zeroconf-0.154.1.tar.gz"
+    sha256 "2fca3578ef75cbb4d623b35679849b7dfbb2ed956910153039354d297e1910b9"
   end
 
   resource "zopfli" do

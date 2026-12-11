@@ -1,6 +1,6 @@
 cask "timecapsulesmb" do
-  version "3.8.9"
-  sha256 "b066b4c572352ee75323645a8f9149c787a8b21bcec6a117a3c072cdab455c47"
+  version "3.9.0"
+  sha256 "33176da6a5b02c5b3968b9f04411484b19b8930f4c07c7630ce3a25db950e7e8"
 
   url "https://github.com/jamesyc/TimeCapsuleSMB/releases/download/v#{version}/TimeCapsuleSMB.dmg"
   name "TimeCapsuleSMB"
